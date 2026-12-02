@@ -2,7 +2,7 @@
 <manifest>
   <remote name="user" fetch="https://github.com/UrAbsentFather69/" />
   <remote name="sedona61" fetch="https://github.com/Motorola-Sedona61/" />
-  <remote name="github" fetch="https://github.com/" />
+  <remote name="gh" fetch="https://github.com/" />
 
   <!-- Keep Vanilla (skip GMS if using Project-PenguinOS manifest) -->
   <remove-project name="android_vendor_google_gms" optional="true" />
