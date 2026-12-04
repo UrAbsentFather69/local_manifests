@@ -27,7 +27,7 @@
   <!-- Untouched Moto Camera -->
   <project name="project-moon-gazer/vendor_motorola_camera" path="vendor/motorola/camera" remote="gh" revision="refs/heads/main" clone-depth="1" />
 
-  <!-- Essential SM6375 6.1 QCOM HALs (Cleaned of legacy duplicates) -->
+  <!-- Essential SM6375 6.1 QCOM HALs -->
   <remove-project path="vendor/qcom/opensource/healthd-ext" optional="true" />
   <project name="android_vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
   <remove-project path="hardware/qcom-caf/bootctrl" optional="true" />
@@ -41,15 +41,9 @@
   <remove-project path="hardware/qcom-caf/thermal" optional="true" />
   <project name="android_hardware_qcom_thermal" path="hardware/qcom-caf/thermal" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
 
-  <!-- Unified Clean Audio HAL Stack (No duplicate legacy HALs) -->
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/primary-hal" optional="true" />
-  <project name="android_hardware_qcom_audio_ar" path="hardware/qcom-caf/sm6375-6.1/audio/primary-hal" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/pal" optional="true" />
-  <project name="android_vendor_qcom_opensource_arpal_lx" path="hardware/qcom-caf/sm6375-6.1/audio/pal" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/agm" optional="true" />
-  <project name="android_vendor_qcom_opensource_agm" path="hardware/qcom-caf/sm6375-6.1/audio/agm" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
-  <remove-project path="hardware/qcom-caf/sm6375-6.1/audio/graphservices" optional="true" />
-  <project name="android_vendor_qcom_opensource_audioreach_graphservices" path="hardware/qcom-caf/sm6375-6.1/audio/graphservices" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
+  <!-- Retained APR/Q6 Audio HAL for fogos (No AudioReach duplicates) -->
+  <remove-project path="hardware/qcom-caf/fogos-legacy-audio" optional="true" />
+  <project name="android_hardware_qcom_audio" path="hardware/qcom-caf/fogos-legacy-audio" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
 
   <!-- Clean Hardware Repos (Using YOUR newly cleaned fork) -->
   <remove-project path="hardware/motorola" optional="true" />
